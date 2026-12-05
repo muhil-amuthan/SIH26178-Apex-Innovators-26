@@ -1,5 +1,14 @@
 # AI-Powered Interconnected Environmental Monitoring & Early-Warning System
 
+> **In one minute:** A multi-node environmental early-warning system concept for flood, forest-fire/air-quality and landslide monitoring, combining sensors, edge processing, GPS, local logging and LoRa communication.
+>
+> **Who this is for:** Students, hardware developers and evaluators interested in disaster-management IoT and resilient environmental monitoring.
+>
+> **Quick start:** Read the system architecture and node-specific hardware sections first; firmware and hardware bring-up should follow the wiring and component documentation.
+>
+> **Explore:** Use the sections below to understand the project before opening the code or following the setup steps.
+
+
 ## Smart India Hackathon 2026
 
 **Problem Statement ID:** SIH26178  
