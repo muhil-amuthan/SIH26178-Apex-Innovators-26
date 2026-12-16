@@ -1,5 +1,11 @@
 # AI-Powered Interconnected Environmental Monitoring & Early-Warning System
 
+## 🔗 Project Links
+
+- **Live Demo:** Not publicly deployed yet. Use the local setup instructions in this README.
+- **Source Code:** [GitHub Repository](https://github.com/muhil-amuthan/SIH26178-Apex-Innovators-26)
+- **Portfolio:** [Muhil Amuthan Portfolio](https://muhil-dev.vercel.app)
+
 > **In one minute:** A multi-node environmental early-warning system concept for flood, forest-fire/air-quality and landslide monitoring, combining sensors, edge processing, GPS, local logging and LoRa communication.
 >
 > **Who this is for:** Students, hardware developers and evaluators interested in disaster-management IoT and resilient environmental monitoring.
